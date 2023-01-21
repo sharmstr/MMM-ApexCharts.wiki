@@ -16,6 +16,7 @@ Pie chart with default options:
 }
 ````
 ![](.github/sampleA.png)
+[[https://github.com/sharmstr/MMM-ApexCharts/blob/main/.github/sampleA.png|alt=sampleA]]
 
 Same pie chart with custom options:
 ````javascript
