@@ -36,4 +36,4 @@ Same pie chart with custom options:
   }
 }
 ````
-![](.github/sampleB.png)
+[[https://github.com/sharmstr/MMM-ApexCharts/blob/master/.github/sampleB.png|alt=sampleB]]
