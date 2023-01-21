@@ -10,8 +10,7 @@ Depending on the the type of chart, you may also have to add the chartJsonSeries
 
 Option values:
 
-First Header  | Second Header
-------------- | -------------
+
 Content Cell  | Content Cell
 Content Cell  |  \| 
 
