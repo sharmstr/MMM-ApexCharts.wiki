@@ -36,4 +36,41 @@ chartJsonSeriesFormat: 'pie'
  ```
 
 ## Examples ##
+Fetching chart data from JSON API
+````javascript
+{
+  module: "MMM-ApexCharts",
+  position: "top_center",
+  header: "Sample Chart JSON",
+  config: {
+    chartID: 2,  // Important when more than one chart
+    chartInterval: 1000 * 60, // fetch JSON data every x milliseconds
+    chartDataLabels: false,
+    chartJsonSeriesFormat: 'paired',
+    chartJsonUrl: 'http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/paired',
+    chartMonochromeColor: '#ffffff',
+    chartConfig: {
+      chart: {
+        type: 'bar',
+        zoom: {
+          enabled: false,
+        }
+      },
+      series: [],
+      noData: {
+        text: 'Loading...'
+      },
+      xaxis: {
+        type: 'category',
+        tickPlacement: 'on',
+        labels: {
+          rotate: -45,
+          rotateAlways: true
+        }
+      }
+    }
+  }
+}
+````
+[[https://github.com/sharmstr/MMM-ApexCharts/blob/master/.github/sampleJson.png|alt=sampleJson]]
 
