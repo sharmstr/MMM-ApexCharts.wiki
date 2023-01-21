@@ -2,7 +2,7 @@
 
 In order to get data via JSON api, you need to add the chartJsonUrl option when calling the module.
 
-`code(chartJsonUrl: 'http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/paired')`
+`chartJsonUrl: 'http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/paired'`
 
 Depending on the the type of chart, you may also have to add the chartJsonSeriesFormat option.
 
