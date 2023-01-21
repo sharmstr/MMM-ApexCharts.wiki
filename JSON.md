@@ -74,7 +74,7 @@ Fetching chart data from JSON API
 ````
 [[https://github.com/sharmstr/MMM-ApexCharts/blob/master/.github/sampleJson.png|alt=sampleJson]]
 
-Fetching chart data from JSON API
+Fetching chart data from JSON API to create stacked chart
 ````javascript
 {
   module: "MMM-ApexCharts",
