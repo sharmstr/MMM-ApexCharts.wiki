@@ -1,8 +1,8 @@
-#Fetching chart data via JSON endpoint
+##Fetching chart data via JSON endpoint
 
-In order to get data via JSON api, you need to add the chartJsonUrl option when calling the module
+In order to get data via JSON api, you need to add the chartJsonUrl option when calling the module.
 
-ex:  chartJsonUrl: 'http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/paired'
+chartJsonUrl: 'http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/paired'
 
 Depending on the the type of chart, you may also have to add the chartJsonSeriesFormat option.
 
