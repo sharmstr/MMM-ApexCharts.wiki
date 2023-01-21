@@ -1,4 +1,4 @@
-##Fetching chart data via JSON endpoint
+# Fetching chart data via JSON endpoint #
 
 In order to get data via JSON api, you need to add the chartJsonUrl option when calling the module.
 
