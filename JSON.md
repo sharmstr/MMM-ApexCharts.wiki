@@ -9,11 +9,11 @@ chartJsonUrl: 'http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/paired
 
  ```
 
-By default, the chart data will only load at runtime.  If you want to schedule the data to update the chart at a specific interval, you need to add the **chartInterval** option.  The interval is in milliseconds .  So, to update every 60 seconds you would use:
+By default, the chart data will only load at runtime.  If you want to schedule the data to update the chart at a specific interval, you need to add the **chartJsonInterval** option.  The interval is in milliseconds .  So, to update every 60 seconds you would use:
 
 ```javascript
 
-chartInterval: 1000 * 60
+chartJsonInterval: 1000 * 60
 
 
  ```
@@ -32,38 +32,38 @@ labels or categories| Chart requires either "labels" defined in chart options or
 Fetching chart data from JSON API
 ````javascript
 {
-  module: "MMM-ApexCharts",
-  position: "top_center",
-  header: "Sample Chart JSON",
-  config: {
-    chartID: 2,  // Important when more than one chart
-    chartInterval: 1000 * 60, // fetch JSON data every x milliseconds
-    chartDataLabels: false,
-    chartJsonSeriesFormat: 'paired',
-    chartJsonUrl: 'http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/paired',
-    chartMonochromeColor: '#ffffff',
-    chartConfig: {
-      chart: {
-        type: 'bar',
-        zoom: {
-          enabled: false,
-        }
-      },
-      series: [],
-      noData: {
-        text: 'Loading...'
-      },
-      xaxis: {
-        type: 'category',
-        tickPlacement: 'on',
-        labels: {
-          rotate: -45,
-          rotateAlways: true
+      module: "MMM-ApexCharts",
+      position: "top_center",
+      header: "Sample Chart JSON",
+      config: {
+        chartID: 2,  // Important when more than one chart
+        chartDataLabels: false,
+        chartJsonFormat: 'paired',
+        chartJsonInterval: 1000 * 60, // fetch JSON data every x milliseconds
+        chartJsonUrl: 'http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/paired',
+        chartMonochromeColor: '#ffffff',
+        chartConfig: {
+          chart: {
+            type: 'bar',
+            zoom: {
+              enabled: false,
+            }
+          },
+          series: [],
+          noData: {
+            text: 'Loading...'
+          },
+          xaxis: {
+            type: 'category',
+            tickPlacement: 'on',
+            labels: {
+              rotate: -45,
+              rotateAlways: true
+            }
+          }
         }
       }
     }
-  }
-}
 ````
 [[https://github.com/sharmstr/MMM-ApexCharts/blob/master/.github/sampleJson.png|alt=sampleJson]]
 
