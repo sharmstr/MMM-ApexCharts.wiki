@@ -25,15 +25,8 @@ Depending on the the type of chart, you may also have to add the **chartJsonForm
 Value  | When to Use | Sample Data
 ------------- | ------------- | -------------
 paired  | This is the default value.  Data is in a two dimensional array where the 1st index is the x axes value and the 2nd index is the y axes value. The x value can be numeric or a category. | [JSON Paired](http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/paired)
-labels or categories| Chart requires either "labels" defined in chart options or "categories" in x-axis options. | [JSON Pie](http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/paired3)
+labels or categories| Chart requires either "labels" defined in chart options or "categories" in x-axis options. | [JSON w/ lables](http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/stacked)
 
-
-```javascript
-
-chartJsonFormat: 'pie'
-
-
- ```
 
 ## Examples ##
 Fetching chart data from JSON API
@@ -77,49 +70,50 @@ Fetching chart data from JSON API
 Fetching chart data from JSON API to create stacked chart
 ````javascript
 {
-  module: "MMM-ApexCharts",
-  position: "top_center",
-  header: "Sample Stacked Chart JSON",
-    config: {
-      chartID: 4,  // Important when more than one chart
-      chartInterval: 1000 * 60, // fetch JSON data every x seconds
-      chartDataLabels: false,
-      chartJsonSeriesFormat: 'stacked',
-      chartJsonUrl: 'http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/stacked',
-      chartConfig: {
-        chart: {
-          type: 'bar',
-          stacked: true,
-          zoom: {
-            enabled: false,
-          }
-        },
-        series: [],
-        labels: [],
-        noData: {
-          text: 'Loading...'
-        },
-        plotOptions: {
-          bar: {			
-            dataLabels: {
-              position: 'top', // top, center, bottom
-            },
-         }
-       },
-       yaxis: {
-          min: 40000,
-          tickAmount: 10,
-          showForNullSeries: true,
-          forceNiceScale: true,
-          labels: {
-            formatter: function (value) {
-              return value.toLocaleString("en-US",{style:"currency", currency:"USD", minimumFractionDigits: 0});
+      module: "MMM-ApexCharts",
+      position: "top_center",
+      header: "Sample Stacked Chart JSON",
+      config: {
+        chartID: 4,  // Important when more than one chart
+        chartDataLabels: false,
+        chartJsonFormat: 'labels',
+        chartJsonInterval: 1000 * 60, // fetch JSON data every x seconds
+        chartJsonSeriesName: 'series',
+        chartJsonUrl: 'http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/stacked',
+        chartConfig: {
+          chart: {
+            type: 'bar',
+            stacked: true,
+            zoom: {
+              enabled: false,
+            }
+          },
+          series: [],
+          labels: [],
+          noData: {
+            text: 'Loading...'
+          },
+          plotOptions: {
+            bar: {			
+              dataLabels: {
+                position: 'top', // top, center, bottom
+              },
+            }
+          },
+          yaxis: {
+            min: 40000,
+            tickAmount: 10,
+            showForNullSeries: true,
+            forceNiceScale: true,
+            labels: {
+              formatter: function (value) {
+                return value.toLocaleString("en-US",{style:"currency", currency:"USD", minimumFractionDigits: 0});
+              }
             }
           }
         }
       }
     }
-}
 ````
 [[https://github.com/sharmstr/MMM-ApexCharts/blob/master/.github/sampleJsonStacked.png|alt=sampleJsonStacked]]
 
