@@ -67,4 +67,4 @@ Mixed chart example with data fetched from JSON.  The data structure has keys fo
 
 ````
 
-[[https://github.com/sharmstr/MMM-ApexCharts/blob/master/.github/sampleMultiple.png|alt=sampleMixed]]
+[[https://github.com/sharmstr/MMM-ApexCharts/blob/master/.github/sampleMixed.png|alt=sampleMixed]]
