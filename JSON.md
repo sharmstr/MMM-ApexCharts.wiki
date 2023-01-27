@@ -18,19 +18,19 @@ chartInterval: 1000 * 60
 
  ```
 
-Depending on the the type of chart, you may also have to add the **chartJsonSeriesFormat** option.
+Depending on the the type of chart, you may also have to add the **chartJsonFormat** option.
 
 ### Option values: ###
 
 Value  | When to Use | Sample Data
 ------------- | ------------- | -------------
-paired  | This is the default value.  Its used for simple bar and line charts. | [JSON Paired](http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/paired)
-pie| Used for pie, radial and donut charts. | [JSON Pie](http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/paired2)
-stacked|  Used for stacked bar and column charts. | [JSON Stacked](http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/stacked)
+paired  | This is the default value.  Data is in a two dimensional array where the 1st index is the x axes value and the 2nd index is the y axes value. The x value can be numeric or a category. | [JSON Paired](http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/paired)
+labels or categories| Chart requires either "labels" defined in chart options or "categories" in x-axis options. | [JSON Pie](http://my-json-server.typicode.com/sharmstr/MMM-ApexCharts/paired3)
+
 
 ```javascript
 
-chartJsonSeriesFormat: 'pie'
+chartJsonFormat: 'pie'
 
 
  ```
